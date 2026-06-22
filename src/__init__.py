@@ -1,0 +1,2 @@
+"""Vietnam Enterprise Intelligence platform."""
+
